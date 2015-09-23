@@ -8,7 +8,7 @@
 * _index_: index of pump in list of links
 * _type_:  Pump type (see below)
 
-**Returns:** Returns an [Error codes](https://github.com/OpenWaterAnalytics/EPANET/wiki/Error-Codes)
+**Returns:** Returns an [error code](https://github.com/OpenWaterAnalytics/EPANET/wiki/Error-Codes)
 
 **Notes:**
 Pump type can be one of the following:
