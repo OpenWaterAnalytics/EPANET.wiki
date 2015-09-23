@@ -1,13 +1,7 @@
-Error Codes 
-
-Warning Codes 
-
-File Descriptions 
-
-Input File Format 
-
-Output File Format 
-
-Support Files 
-
-Units of Measurement 
+* Error Codes 
+* Warning Codes 
+* File Descriptions 
+* Input File Format 
+* Output File Format 
+* Support Files 
+* Units of Measurement 
