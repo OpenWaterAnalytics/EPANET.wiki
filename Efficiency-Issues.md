@@ -1,6 +1,7 @@
 When making multiple hydraulic analyses on the same network (as would be done in an optimization procedure), do not use repeated calls to `ENsolveH`. Instead, use an iterated `ENrunH` - `ENnextH` loop as shown below: 
 
-`int stop;
+``` C
+int stop;
 long t, tstep; 
 ENopenH(); 
 stop = 0; 
@@ -13,7 +14,8 @@ do {
     ENnextH(&tstep); 
   } while (tstep > 0 && !stop); 
 } while (!stop); 
-ENcloseH();`
+ENcloseH();
+```
 
 In the code above, `setparams()` would be a user-defined function which modifies the network in same manner from one iteration to the next. Another user-defined function, `evalresults()`, would evaluate the results at time t and set the value of a stop flag that signals the end of the iterations. Note that the argument passed to `ENinitH()` is `0`, indicating that there is no need to save hydraulic results to file since they are being used directly as they are generated. This will also speed up the computations. 
 
