@@ -34,3 +34,77 @@ void HydrantRating(char *MyNode, int N, float D[], float P[])
    ENclose(); 
  }  
 ```
+
+**Pascal Code:**
+``` Pascal
+uses epanet2; {Import unit supplied with Toolkit} 
+
+procedure HydrantRating(MyNode: PChar; N: Integer; 
+    D: array of Single; var P: array of Single); 
+
+var 
+   i, nodeindex: Integer; 
+   t: LongInt; 
+   pressure: Single; 
+
+begin 
+{ Open the EPANET toolkit & hydraulics solver } 
+   ENopen('example2.inp', 'example2.rpt', ''); 
+   ENopenH(); 
+
+{ Get the index of the node of interest } 
+   ENgetnodeindex(MyNode, nodeindex); 
+
+{ Iterate over all demands } 
+   for i := 1 to N do 
+   begin 
+   { Set nodal demand, initialize hydraulics, make a } 
+   { single period run, and retrieve pressure } 
+      ENsetnodevalue(nodeindex, EN_BASEDEMAND, D[i]); 
+      ENinitH(0); 
+      ENrunH(t); 
+      ENgetnodevalue(nodeindex, EN_PRESSURE, pressure); 
+      P[i] := pressure; 
+   end; 
+
+{ Close hydraulics solver & toolkit } 
+   ENcloseH(); 
+   ENclose(); 
+end;  
+```
+
+**Visual Basic Code:**
+``` VB
+'Add EPANET2.BAS as a code module to your project 
+
+Sub HydrantRating(ByVal MyNode as String, N as Long,_ 
+   D() as Single, P() as Single) 
+
+  Dim i as Long 
+  Dim nodeindex as Long 
+  Dim t as Long 
+  Dim pressure as Single 
+
+  'Open the EPANET toolkit and hydraulics solver 
+  ENopen "example2.inp", "example2.rpt", "" 
+  ENopenH 
+
+  'Get the index of the node of interest 
+  ENgetnodeindex MyNode, nodeindex 
+
+  'Iterate over all demands 
+  For i = 1 to N 
+    'Set nodal demand, initialize hydraulics, make a 
+    'single period run, and retrieve pressure 
+    ENsetnodevalue nodeindex, EN_BASEDEMAND, D(i) 
+    ENinitH 0 
+    ENrunH t 
+    ENgetnodevalue nodeindex, EN_PRESSURE, pressure 
+    P(i) = pressure 
+  Next i 
+
+  'Close hydraulics solver & toolkit 
+  ENcloseH 
+  ENclose 
+End Sub
+```
