@@ -1,5 +1,5 @@
-|Code|Description|Remark|
-|:--:|-----------|------|
+|Code|Description|
+|:--:|-----------|
 |0|No error|
 |101|Insufficient memory|
 |102|No network data to process|
