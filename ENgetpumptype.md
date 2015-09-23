@@ -12,8 +12,11 @@
 
 **Notes:**
 Pump type can be one of the following:
-* EN_CONST_HP     0     constant horsepower
-* EN_POWER_FUNC   1     power function
-* EN_CUSTOM       2     user-defined custom curve
+
+|Constant|Value|Description|
+|--------|:-----:|-----------|
+|EN_CONST_HP|0|constant horsepower|
+|EN_POWER_FUNC|1|power function|
+|EN_CUSTOM|2|user-defined custom curve|
 
 **See Also:**
