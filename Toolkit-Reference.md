@@ -1,4 +1,4 @@
-* Error Codes 
+* [Error Codes](Error-Codes)
 * Warning Codes 
 * File Descriptions 
 * Input File Format 
