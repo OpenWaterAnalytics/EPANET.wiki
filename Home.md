@@ -2,7 +2,7 @@ EPANET is a program that analyzes the hydraulic and water quality behavior of wa
 
 * [Toolkit Overview](https://github.com/OpenWaterAnalytics/EPANET/wiki/Toolkit-Overview)
 * [Data Flow Diagram](https://github.com/OpenWaterAnalytics/EPANET/wiki/Data-Flow-Diagram)
-* How to Use the Toolkit 
+* [How to Use the Toolkit](https://github.com/OpenWaterAnalytics/EPANET/wiki/How-to-Use-the-Toolkit)
 * Example Applications 
 * Efficiency Issues 
 * Toolkit Functions by Task 
