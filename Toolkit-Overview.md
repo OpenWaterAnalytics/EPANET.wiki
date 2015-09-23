@@ -8,6 +8,6 @@ The Toolkit provides a series of functions that allow programmers to customize t
 4. Run a full hydraulic simulation using the `ENsolveH` function (which automatically saves results to a Hydraulics file) or use the `ENopenH` - `ENinitH` - `ENrunH` - `ENnextH` - `ENcloseH` series of functions to step through a hydraulic simulation, accessing results along the way with the `ENgetxxx` series of functions.  
 5. Run a full water quality simulation using `ENsolveQ` (which automatically saves hydraulic and water quality results to an Output file) or use the `ENopenQ` - `ENinitQ` - `ENrunQ` - `ENnextQ` (or `ENstepQ`) - `ENcloseQ` series of functions to step through a water quality simulation, accessing results along the way with the `ENgetxxx` series of functions.  
 6. Return to Step 2 to run additional analyses or use the `ENreport` function to write a formatted report to the Report file.  
-7. Call the `ENclose` function to close all files and release system memory.  
+7. Call the [ENclose](https://github.com/OpenWaterAnalytics/EPANET/wiki/ENclose) function to close all files and release system memory.  
 
 More specific examples of using the functions can be found in the Example Applications topic. 
