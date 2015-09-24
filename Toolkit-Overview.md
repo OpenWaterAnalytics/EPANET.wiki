@@ -2,12 +2,12 @@ The Programmer's Toolkit is an extension of the EPANET simulation package. EPANE
 
 The Toolkit provides a series of functions that allow programmers to customize the use of EPANET's hydraulic and water quality solution engine to their own applications. Before using the Toolkit one should become familiar with the way that EPANET represents a pipe network and the design and operating information it requires to perform a simulation. This information can be obtained from reading EPANET's on-line Help file or from the EPANET Users Manual. 
 
-1. A typical usage of the Toolkit functions to analyze a distribution system might look as follows: 
-2. Use the [ENopen](ENopen) function to open the Toolkit system, along with an EPANET Input file.  
-3. Use the `ENsetxxx` series of functions to change selected system characteristics.  
-4. Run a full hydraulic simulation using the [ENsolveH](ENsolveH) function (which automatically saves results to a Hydraulics file) or use the [ENopenH](ENopenH) - [ENinitH](ENinitH) - [ENrunH](ENrunH) - [ENnextH](ENnextH) - [ENcloseH](ENcloseH) series of functions to step through a hydraulic simulation, accessing results along the way with the `ENgetxxx` series of functions.  
-5. Run a full water quality simulation using [ENsolveQ](ENsolveQ) (which automatically saves hydraulic and water quality results to an Output file) or use the [ENopenQ](ENopenQ) - [ENinitQ](ENinitQ) - [ENrunQ](ENrunQ) - [ENnextQ](ENnextQ) (or [ENstepQ](ENstepQ)) - [ENcloseQ](ENcloseQ) series of functions to step through a water quality simulation, accessing results along the way with the `ENgetxxx` series of functions.  
-6. Return to Step 2 to run additional analyses or use the [ENreport](ENreport) function to write a formatted report to the Report file.  
-7. Call the [ENclose](ENclose) function to close all files and release system memory.  
+A typical usage of the Toolkit functions to analyze a distribution system might look as follows: 
+1. Use the [ENopen](ENopen) function to open the Toolkit system, along with an EPANET [Input file](Input-File).
+2. Use the `ENsetxxx` series of functions to change selected system characteristics.  
+3. Run a full hydraulic simulation using the [ENsolveH](ENsolveH) function (which automatically saves results to a [Hydraulics file](Hydraulics-File)) or use the [ENopenH](ENopenH) - [ENinitH](ENinitH) - [ENrunH](ENrunH) - [ENnextH](ENnextH) - [ENcloseH](ENcloseH) series of functions to step through a hydraulic simulation, accessing results along the way with the `ENgetxxx` series of functions.  
+4. Run a full water quality simulation using [ENsolveQ](ENsolveQ) (which automatically saves hydraulic and water quality results to an Output file) or use the [ENopenQ](ENopenQ) - [ENinitQ](ENinitQ) - [ENrunQ](ENrunQ) - [ENnextQ](ENnextQ) (or [ENstepQ](ENstepQ)) - [ENcloseQ](ENcloseQ) series of functions to step through a water quality simulation, accessing results along the way with the `ENgetxxx` series of functions.  
+5. Return to Step 2 to run additional analyses or use the [ENreport](ENreport) function to write a formatted report to the [Report file](Report-File).  
+6. Call the [ENclose](ENclose) function to close all files and release system memory.  
 
 More specific examples of using the functions can be found in the [Example Applications](Example-Applications) topic. 
