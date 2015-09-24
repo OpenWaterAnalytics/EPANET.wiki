@@ -1,0 +1,5 @@
+The Report file is the second file name supplied to the ENopen (or ENepanet) function. It is used to log any error messages that occur when the Input file is being processed and to record all status messages that are generated during a hydraulic simulation. In addition, if the ENreport function is called the resulting report can also be written to this file aa can user-generated lines of text using the ENwriteline function. The format of the report is controlled by statements placed in the [REPORT] section of the Input file and by similar statements included in calls to the ENsetreport function. Only results at a specified uniform reporting time interval are written to this file. 
+
+To suppress the writing of all error and warning messages to the Report file either include the command MESSAGES NO in the [REPORT] section of the Input file or call the Toolkit function ENsetreport("MESSAGES NO"). 
+
+To route a formatted report to a different file than the Report file either include the command FILE filename in the [REPORT] section of the Input file or call the Toolkit function ENsetreport("FILE filename"), where filename is the name of the file to use.
