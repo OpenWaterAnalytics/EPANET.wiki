@@ -8,7 +8,7 @@ Quality
  Options & 
 Reporting 
  
-[[TITLE]](%5BTITLE%5D)
+[TITLE](%5BTITLE%5D)
  [CURVES] 
  [QUALITY] 
  [OPTIONS] 
