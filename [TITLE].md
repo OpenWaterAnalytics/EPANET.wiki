@@ -1,8 +1,11 @@
-Purpose: 
+**Purpose:**
+
 Attaches a descriptive title to the network being analyzed. 
 
-Format: 
+**Format:**
+
 Any number of lines of text. 
 
-Remarks: 
+**Remarks:**
+
 The [TITLE] section is optional. 
