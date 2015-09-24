@@ -2,7 +2,8 @@ The Programmer's Toolkit is an extension of the EPANET simulation package. EPANE
 
 The Toolkit provides a series of functions that allow programmers to customize the use of EPANET's hydraulic and water quality solution engine to their own applications. Before using the Toolkit one should become familiar with the way that EPANET represents a pipe network and the design and operating information it requires to perform a simulation. This information can be obtained from reading EPANET's on-line Help file or from the EPANET Users Manual. 
 
-A typical usage of the Toolkit functions to analyze a distribution system might look as follows: 
+A typical usage of the Toolkit functions to analyze a distribution system might look as follows:
+
 1. Use the [ENopen](ENopen) function to open the Toolkit system, along with an EPANET [Input file](Input-File).
 2. Use the `ENsetxxx` series of functions to change selected system characteristics.  
 3. Run a full hydraulic simulation using the [ENsolveH](ENsolveH) function (which automatically saves results to a [Hydraulics file](Hydraulics-File)) or use the [ENopenH](ENopenH) - [ENinitH](ENinitH) - [ENrunH](ENrunH) - [ENnextH](ENnextH) - [ENcloseH](ENcloseH) series of functions to step through a hydraulic simulation, accessing results along the way with the `ENgetxxx` series of functions.  
