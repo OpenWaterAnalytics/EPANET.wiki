@@ -10,4 +10,4 @@ The Toolkit provides a series of functions that allow programmers to customize t
 6. Return to Step 2 to run additional analyses or use the [ENreport](ENreport) function to write a formatted report to the Report file.  
 7. Call the [ENclose](ENclose) function to close all files and release system memory.  
 
-More specific examples of using the functions can be found in the Example Applications topic. 
+More specific examples of using the functions can be found in the [Example Applications](Example-Applications) topic. 
