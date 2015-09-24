@@ -2,19 +2,21 @@ The Toolkit has some built-in capabilities to produce formatted output results s
 
 The ENsetreport function is used to define the format of a report while the ENreport function actually writes the report. The latter should be called only after a hydraulic or water quality analysis has been made. An example of creating a report that lists all nodes where the pressure variation over the duration of the simulation exceeds 20 psi is shown below: 
 
-	/* Compute ranges (max - min) */ 
-	ENsettimeparam(EN_STATISTIC, EN_RANGE); 
+``` C
+/* Compute ranges (max - min) */ 
+ENsettimeparam(EN_STATISTIC, EN_RANGE); 
 
-	/* Solve hydraulics */ 
-	ENsolveH();
-	ENsaveH();
+/* Solve hydraulics */ 
+ENsolveH();
+ENsaveH();
 
-	/* Define contents of the report */ 
-	ENresetreport();
-	ENsetreport("FILE myfile.rpt");
-	ENsetreport("NODES ALL");
-	ENsetreport("PRESSURE PRECISION 1");
-	ENsetreport("PRESSURE ABOVE 20");
+/* Define contents of the report */ 
+ENresetreport();
+ENsetreport("FILE myfile.rpt");
+ENsetreport("NODES ALL");
+ENsetreport("PRESSURE PRECISION 1");
+ENsetreport("PRESSURE ABOVE 20");
 
-	/* Write the report to file */ 
-	ENreport();
+/* Write the report to file */ 
+ENreport();
+```
