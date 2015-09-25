@@ -2,10 +2,10 @@ The Toolkit uses an unformatted binary output file to store both hydraulic and w
 
 |**Section**|**Size in Bytes**|
 |-------|-------------|
-|Prolog|884 + 36*Nnodes + 52*Nlinks + 8*Ntanks|
-|Energy Use|28*Npumps + 4|
-|Dynamic Results|(16*Nnodes + 32*Nlinks)*Nperiods|
-|Epilog|28|
+|[Prolog](Output-File---Prolog)|884 + 36*Nnodes + 52*Nlinks + 8*Ntanks|
+|[Energy Use](Output-File---Energy-Use)|28*Npumps + 4|
+|[Dynamic Results](Output-File---Dynamic-Results)|(16*Nnodes + 32*Nlinks)*Nperiods|
+|[Epilog](Output-File---Epilog)|28|
  
     
 **Where:**
