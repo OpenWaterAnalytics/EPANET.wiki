@@ -1,8 +1,8 @@
-ENaddpattern
+[ENaddpattern](ENaddpattern)
 
-ENclose
-ENcloseH
-ENcloseQ
+[ENclose](ENclose)
+[ENcloseH](ENcloseH)
+[ENcloseQ](ENcloseQ)
 
 ENepanet
 ENgetcontrol
