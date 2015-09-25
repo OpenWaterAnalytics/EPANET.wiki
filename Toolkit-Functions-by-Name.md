@@ -1,67 +1,67 @@
-ENaddpattern 
+ENaddpattern
 
-ENclose 
-ENcloseH 
-ENcloseQ 
+ENclose
+ENcloseH
+ENcloseQ
 
-ENepanet 
-ENgetcontrol 
-ENgetcount 
-ENgeterror 
-ENgetflowunits 
+ENepanet
+ENgetcontrol
+ENgetcount
+ENgeterror
+ENgetflowunits
 
-ENgetlinkid 
-ENgetlinkindex 
-ENgetlinknodes 
-ENgetlinktype 
-ENgetlinkvalue 
+ENgetlinkid
+ENgetlinkindex
+ENgetlinknodes
+ENgetlinktype
+ENgetlinkvalue
 
-ENgetnodeid 
-ENgetnodeindex 
-ENgetnodetype 
-ENgetnodevalue 
+ENgetnodeid
+ENgetnodeindex
+ENgetnodetype
+ENgetnodevalue
 
-ENgetoption 
-ENgetpatternid 
-ENgetpatternindex 
-ENgetpatternlen 
-ENgetpatternvalue 
-ENgetqualtype 
-ENgettimeparam 
+ENgetoption
+ENgetpatternid
+ENgetpatternindex
+ENgetpatternlen
+ENgetpatternvalue
+ENgetqualtype
+ENgettimeparam
 
-ENinitH 
-ENinitQ 
+ENinitH
+ENinitQ
 
-ENnextH 
-ENnextQ 
-ENopen 
-ENopenH 
-ENopenQ 
+ENnextH
+ENnextQ
+ENopen
+ENopenH
+ENopenQ
 
-ENreport 
-ENresetreport 
-ENrunH 
-ENrunQ 
+ENreport
+ENresetreport
+ENrunH
+ENrunQ
 
-ENsaveH 
-ENsavehydfile 
-ENsaveinpfile 
+ENsaveH
+ENsavehydfile
+ENsaveinpfile
 
-ENsetcontrol 
-ENsetlinkvalue 
-ENsetnodevalue 
-ENsetoption 
-ENsetpattern 
-ENsetpatternvalue 
-ENsetqualtype 
-ENsetreport 
-ENsetstatusreport 
-ENsettimeparam 
+ENsetcontrol
+ENsetlinkvalue
+ENsetnodevalue
+ENsetoption
+ENsetpattern
+ENsetpatternvalue
+ENsetqualtype
+ENsetreport
+ENsetstatusreport
+ENsettimeparam
 
-ENsolveH 
-ENsolveQ 
-ENstepQ 
+ENsolveH
+ENsolveQ
+ENstepQ
 
-ENusehydfile 
+ENusehydfile
 
-ENwriteline 
+ENwriteline
