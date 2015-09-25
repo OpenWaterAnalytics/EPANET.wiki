@@ -5,16 +5,16 @@
 |Opening and closing the EPANET Toolkit system|[ENopen](ENopen)|
 ||[ENclose](ENclose)|
 |||
-|Retrieving information about network nodes|ENgetnodeindex|
-||ENgetnodeid|
-||ENgetnodetype|
-||ENgetnodevalue|
+|Retrieving information about network nodes|[ENgetnodeindex](ENgetnodeindex)|
+||[ENgetnodeid](ENgetnodeid)|
+||[ENgetnodetype](ENgetnodetype)|
+||[ENgetnodevalue](ENgetnodevalue)|
 |||
-|Retrieving information about network links|ENgetlinkindex|
-||ENgetlinkid|
-||ENgetlinktype|
-||ENgetlinknodes|
-||ENgetlinkvalue|
+|Retrieving information about network links|[ENgetlinkindex](ENgetlinkindex)|
+||[ENgetlinkid](ENgetlinkid)|
+||[ENgetlinktype](ENgetlinktype)|
+||[ENgetlinknodes](ENgetlinknodes)|
+||[ENgetlinkvalue](ENgetlinkvalue)|
 |||
 |Retrieving information about time patterns|ENgetpatternid|
 ||ENgetpatternindex|
