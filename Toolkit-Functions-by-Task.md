@@ -1,9 +1,9 @@
 |**TASK**|**FUNCTION**|
 |----|--------|
-|Running a complete "command line style" simulation|ENepanet|
+|Running a complete "command line style" simulation|[ENepanet](ENepanet)|
 |||
-|Opening and closing the EPANET Toolkit system|ENopen|
-||ENclose|
+|Opening and closing the EPANET Toolkit system|[ENopen](ENopen)|
+||[ENclose](ENclose)|
 |||
 |Retrieving information about network nodes|ENgetnodeindex|
 ||ENgetnodeid|
@@ -47,7 +47,7 @@
 |||
 |Running a water quality analysis|ENsolveQ|
 ||ENopenQ|
-|ENinitQ|
+||ENinitQ|
 ||ENrunQ|
 ||ENnextQ|
 ||ENstepQ|
