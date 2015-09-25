@@ -1,8 +1,11 @@
 ENaddpattern
 
 ENclose
+
 ENcloseH
+
 ENcloseQ
+
 
 ENepanet
 ENgetcontrol
