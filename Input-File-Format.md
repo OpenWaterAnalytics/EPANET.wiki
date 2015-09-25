@@ -2,14 +2,14 @@ The EPANET Toolkit works with an input text file that describes the pipe network
 
 |Network Components|System Operation|Water Quality|Options & Reporting|
 |:----------------:|:--------------:|:-----------:|:-----------------:|
-|[[TITLE](%5BTITLE%5D)]|[CURVES]|[QUALITY]|[OPTIONS]|
-|[[JUNCTIONS](%5BJUNCTIONS%5D)]|[PATTERNS]|[REACTIONS]|[TIMES]|
+|[[TITLE](%5BTITLE%5D)]|[[CURVES](%5BCURVES%5D)]|[[QUALITY](%5BQUALITY%5D)]|[OPTIONS]|
+|[[JUNCTIONS](%5BJUNCTIONS%5D)]|[[PATTERNS](%5BPATTERNS%5D)]|[REACTIONS]|[TIMES]|
 |[[RESERVOIRS](%5BRESERVOIRS%5D)]|[ENERGY]|[SOURCES]|[REPORT]|
-|[TANKS]|[STATUS]|[MIXING]|
-|[PIPES]|[CONTROLS]|
-|[PUMPS]|[RULES]|
-|[VALVES]|[DEMANDS]|
-|[EMITTERS]|
+|[[TANKS](%5BTANKS%5D)]|[STATUS]|[MIXING]|
+|[[PIPES](%5BPIPES%5D)]|[CONTROLS]|
+|[[PUMPS](%5BPIPES%5D)]|[RULES]|
+|[[VALVES](%5BVALVES%5D)]|[DEMANDS]|
+|[[EMITTERS](%5BEMITTERS%5D)]|
     
 The order of sections is not important. However, whenever a node or link is referred to in a section it must have already been defined in the [JUNCTIONS], [RESERVOIRS], [TANKS], [PIPES], [PUMPS], or [VALVES] sections. Thus it is recommended that these sections be placed first.
 
