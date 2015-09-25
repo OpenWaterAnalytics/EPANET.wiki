@@ -1,1 +1,21 @@
-ENopen
+**Declaration:** 
+
+`int ENopen( char* f1, char* f2, char* f3)`
+ 
+**Description:**  Opens the Toolkit to analyze a particular distribution system.  
+
+**Arguments:**
+ * _f1_: name of an EPANET Input file 
+ * _f2_: name of an output Report file 
+ * _f3_: name of an optional binary Output file 
+ 
+**Returns:** Returns an [error code](https://github.com/OpenWaterAnalytics/EPANET/wiki/Error-Codes)
+ 
+**Notes:** 
+
+* If there is no need to save EPANET's binary Output file then _f3_ can be an empty string ("").
+
+* ENopen must be called before any of the other toolkit functions (except [ENepanet](ENepanet)) are used.  
+  
+**See Also:** [ENclose](ENclose)  
+ 
