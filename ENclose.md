@@ -1,4 +1,4 @@
-**ENclose**
+**Declaration:**
 
 `int ENclose(void)`
 
