@@ -4,11 +4,11 @@
 [ENcloseH](ENcloseH)
 [ENcloseQ](ENcloseQ)
 
-ENepanet
-ENgetcontrol
-ENgetcount
-ENgeterror
-ENgetflowunits
+[ENepanet](ENepanet)
+[ENgetcontrol](ENgetcontrol)
+[ENgetcount](ENgetcount)
+[ENgeterror](ENgeterror)
+[ENgetflowunits](ENgetflowunits)
 
 ENgetlinkid
 ENgetlinkindex
