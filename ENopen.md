@@ -5,9 +5,9 @@
 **Description:**  Opens the Toolkit to analyze a particular distribution system.  
 
 **Arguments:**
- * _f1_: name of an EPANET Input file 
- * _f2_: name of an output Report file 
- * _f3_: name of an optional binary Output file 
+ * _f1:_ name of an EPANET Input file 
+ * _f2:_ name of an output Report file 
+ * _f3:_ name of an optional binary Output file 
  
 **Returns:** Returns an [error code](https://github.com/OpenWaterAnalytics/EPANET/wiki/Error-Codes)
  
