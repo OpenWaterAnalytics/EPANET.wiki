@@ -15,58 +15,18 @@
 ||AFD (acre-feet / day)|LPS (liters / sec)|
 ||LPM (liters / min)|MLD (megaliters / day)|
 ||CMH (cubic meters / hr)|CMD (cubic meters / day)|
- 
-Friction Factor 
- unitless 
- unitless 
- 
-Head 
- feet 
- meters 
- 
-Length 
- feet 
- meters 
- 
-Minor Loss Coeff. 
- unitless 
- unitless 
- 
-Power 
- horsepower 
- kwatts 
- 
-Pressure 
- psi 
- meters 
- 
-Reaction Coeff. (Bulk) 
- 1/day (1st-order) 
- 1/day (1st-order) 
- 
-Reaction Coeff. (Wall) 
- mass/sq-ft/day (0-order) 
-ft/day (1st-order) 
- mass/sq-m/day (0-order) meters/day (1st-order) 
- 
-Roughness Coeff. 
- millifeet (Darcy-Weisbach) unitless otherwise 
- mm (Darcy-Weisbach) 
-unitless otherwise 
- 
-Source Mass Injection 
- mass/minute 
- mass/minute 
- 
-Velocity 
- ft/sec 
- meters/sec 
- 
-Volume 
- cubic feet 
- cubic meters 
- 
-Water Age 
- hours 
- hours 
- 
+|Friction Factor|unitless|unitless|
+|Head|feet|meters|
+|Length|feet|meters|
+|Minor Loss Coeff.|unitless|unitless|
+|Power|horsepower|kwatts|
+|Pressure|psi|meters|
+|Reaction Coeff. (Bulk)|1/day (1st-order)|1/day (1st-order)|
+|Reaction Coeff. (Wall)|mass/sq-ft/day (0-order)|mass/sq-m/day (0-order)|
+||ft/day (1st-order)|meters/day (1st-order)|
+|Roughness Coeff.|millifeet (Darcy-Weisbach)|mm (Darcy-Weisbach)|
+||unitless otherwise|unitless otherwise|
+|Source Mass Injection|mass/minute|mass/minute|
+|Velocity|ft/sec|meters/sec|
+|Volume|cubic feet|cubic meters|
+|Water Age|hours|hours|
