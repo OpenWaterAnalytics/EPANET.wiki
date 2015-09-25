@@ -9,4 +9,4 @@
 **Notes:**
 ENclose must be called when all processing has been completed, even if an error condition was encountered.
 
-**See Also: [ENopen](https://github.com/OpenWaterAnalytics/EPANET/wiki/ENopen)**
+**See Also:** [ENopen](https://github.com/OpenWaterAnalytics/EPANET/wiki/ENopen)
