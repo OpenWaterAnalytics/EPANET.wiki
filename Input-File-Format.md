@@ -4,7 +4,7 @@ The EPANET Toolkit works with an input text file that describes the pipe network
 |:----------------:|:--------------:|:-----------:|:-----------------:|
 |[[TITLE](%5BTITLE%5D)]|[CURVES]|[QUALITY]|[OPTIONS]|
 |[[JUNCTIONS](%5BJUNCTIONS%5D)]|[PATTERNS]|[REACTIONS]|[TIMES]|
-|[RESERVOIRS]|[ENERGY]|[SOURCES]|[REPORT]|
+|[[RESERVOIRS](%5BRESERVOIRS%5D)]|[ENERGY]|[SOURCES]|[REPORT]|
 |[TANKS]|[STATUS]|[MIXING]|
 |[PIPES]|[CONTROLS]|
 |[PUMPS]|[RULES]|
