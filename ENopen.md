@@ -12,10 +12,9 @@
 **Returns:** Returns an [error code](https://github.com/OpenWaterAnalytics/EPANET/wiki/Error-Codes)
  
 **Notes:** 
+If there is no need to save EPANET's binary Output file then _f3_ can be an empty string ("").
 
-* If there is no need to save EPANET's binary Output file then _f3_ can be an empty string ("").
-
-* ENopen must be called before any of the other toolkit functions (except [ENepanet](ENepanet)) are used.  
+ENopen must be called before any of the other toolkit functions (except [ENepanet](ENepanet)) are used.  
   
 **See Also:** [ENclose](ENclose)  
  
