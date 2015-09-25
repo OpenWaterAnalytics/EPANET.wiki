@@ -1,1 +1,77 @@
-TASK  FUNCTION 
+|TASK|FUNCTION|
+|----|--------|
+|Running a complete "command line style" simulation|ENepanet|
+|Opening and closing the EPANET Toolkit system|ENopen|
+||ENclose|
+|Retrieving information about network nodes|ENgetnodeindex|
+||ENgetnodeid|
+||ENgetnodetype|
+||ENgetnodevalue|
+
+ 
+Retrieving information about network links 
+ ENgetlinkindex 
+ENgetlinkid 
+ENgetlinktype 
+ENgetlinknodes 
+ENgetlinkvalue 
+
+ 
+Retrieving information about time patterns 
+ ENgetpatternid 
+ENgetpatternindex 
+ENgetpatternlen 
+ENgetpatternvalue 
+
+ 
+Retrieving other network information 
+ ENgetcontrol 
+ENgetqualtype 
+ENgetoption 
+
+ 
+Setting new values for network parameters 
+ ENsetcontrol 
+ENsetnodevalue 
+ENsetlinkvalue 
+ENaddpattern 
+ENsetpattern 
+ENsetpatternvalue 
+ENsetqualtype 
+ENsettimeparam 
+ENsetoption 
+
+ 
+Saving and using hydraulic analysis results files 
+ ENsavehydfile 
+ENusehydfile 
+
+ 
+Running a hydraulic analysis 
+ ENsolveH 
+ENopenH 
+ENinitH 
+ENrunH 
+ENnextH 
+ENcloseH 
+
+ 
+Running a water quality analysis 
+ ENsolveQ 
+ENopenQ 
+ENinitQ 
+ENrunQ 
+ENnextQ 
+ENstepQ 
+ENcloseQ 
+
+ 
+Generating an output report 
+ ENsaveH 
+ENsaveinpfile 
+ENreport 
+ENresetreport 
+ENsetreport 
+ENsetstatusreport 
+ENgeterror 
+ENwriteline 
