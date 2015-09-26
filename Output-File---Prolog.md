@@ -1,30 +1,12 @@
-The Prolog section of the binary Output File contains the following data: 
-Item 
- Type 
- # of Bytes 
- 
-Magic Number ( = 516114521) 
- Integer 
- 4 
- 
-Version ( = 200) 
- Integer 
- 4 
- 
-Number of Nodes 
-(Junctions + Reservoirs + Tanks) 
- Integer 
+The **Prolog** section of the binary [Output](Output-File) File contains the following data: 
 
- 4 
- 
-Number of Reservoirs & Tanks 
- Integer 
- 4 
- 
-Number of Links 
-(Pipes + Pumps + Valves) 
- Integer 
- 4 
+|Item|Type|# of Bytes|
+|----|----|:----------:|
+|Magic Number ( = 516114521)|Integer|4|
+|Version ( = 200)|Integer|4|
+|Number of Nodes (Junctions + Reservoirs + Tanks)|Integer|4|
+|Number of Reservoirs & Tanks|Integer|4|
+|Number of Links (Pipes + Pumps + Valves)|Integer|4|
  
 Number of Pumps 
  Integer 
