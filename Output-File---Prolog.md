@@ -49,44 +49,20 @@ Time Statistics Flag|Integer|4|
 |ID String of Each Node|Char|32*Nnodes|
 |ID String of Each Link|Char|32*Nlinks|
 |Index of Head Node of Each Link|Integer|4*Nlinks|
- 
-Index of Tail Node of Each Link 
- Integer 
- 4*Nlinks 
- 
-Type Code of Each Link 
-0 = Pipe with CV 
-1 = Pipe 
-2 = Pump 
-3 = PRV 
-4 = PSV 
-5 = PBV 
-6 = FCV 
-7 = TCV 
-8 = GPV 
- Integer 
- 4*Nlinks 
-
- 
-Node Index of Each Tank 
- Integer 
- 4*Ntanks 
- 
-Cross-Sectional Area of Each Tank 
-(value of 0 denotes a Reservoir) 
-
- Float 
- 4*Ntanks 
-
- 
-Elevation of Each Node 
- Float 
- 4*Nnodes 
- 
-Length of Each Link 
- Float 
- 4*Nlinks 
- 
-Diameter of Each Link 
- Float 
- 4*Nlinks  
+|Index of Tail Node of Each Link|Integer|4*Nlinks|
+|Type Code of Each Link|Integer|4*Nlinks|
+|&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;0 = Pipe with CV|||
+|&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;1 = Pipe|||
+|&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2 = Pump|||
+|&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;3 = PRV|||
+|&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;4 = PSV|||
+|&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;5 = PBV|||
+|&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;6 = FCV|||
+|&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;7 = TCV|||
+|&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;8 = GPV|||
+|Node Index of Each Tank|Integer|4*Ntanks|
+|Cross-Sectional Area of Each Tank|Float|4*Ntanks|
+|&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;(value of 0 denotes a Reservoir)|||
+|Elevation of Each Node|Float|4*Nnodes|
+|Length of Each Link|Float|4*Nlinks|
+|Diameter of Each Link|Float|4*Nlinks|
