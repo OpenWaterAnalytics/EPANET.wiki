@@ -6,14 +6,14 @@ Defines simple controls that modify links based on a single condition.
 
 One line for each control which can be of the form: 
 
-&nbsp; &nbsp;LINK _linkID_ _status_ IF NODE _nodeID_ ABOVE/BELOW _value_ <br>
-&nbsp; &nbsp;LINK _linkID_ _status_ AT TIME _time_ <br>
-&nbsp; &nbsp;LINK _linkID_ _status_ AT CLOCKTIME _clocktime_ AM/PM <br>
+&nbsp; &nbsp;**`LINK`** _linkID_ _status_ **`IF NODE`** _nodeID_ **`ABOVE/BELOW`** _value_ <br>
+&nbsp; &nbsp;**`LINK`** _linkID_ _status_ **`AT TIME`** _time_ <br>
+&nbsp; &nbsp;**`LINK`** _linkID_ _status_ **`AT CLOCKTIME`** _clocktime_ **`AM/PM`** <br>
 
 where: <br> 
 
 _linkID_ &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;= &nbsp; a link ID label    
-_status_ &nbsp;&nbsp; &nbsp; &nbsp; &nbsp;= &nbsp; OPEN or CLOSED, a pump speed setting, or a control valve setting    
+_status_ &nbsp;&nbsp; &nbsp; &nbsp; &nbsp;= &nbsp; **`OPEN`** or **`CLOSED`**, a pump speed setting, or a control valve setting    
 _nodeID_ &nbsp;&nbsp; &nbsp; &nbsp;= &nbsp; a node ID label    
 _value_ &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;= &nbsp; a pressure for a junction or a water level for a tank    
 _time_ &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;= &nbsp; a time since the start of the simulation in hours    
