@@ -42,34 +42,13 @@ Time Statistics Flag|Integer|4|
 |Problem Title (1st line)|Char|80|
 |Problem Title (2nd line)|Char|80|
 |Problem Title (3rd line)|Char|80|
- 
-Name of Input File 
- Char 
- 260 
- 
-Name of Report File 
- Char 
- 260 
- 
-Name of Chemical 
- Char 
- 32 
- 
-Chemical Concentration Units 
- Char 
- 32 
- 
-ID String of Each Node 
- Char 
- 32*Nnodes 
- 
-ID String of Each Link 
- Char 
- 32*Nlinks 
- 
-Index of Head Node of Each Link 
- Integer 
- 4*Nlinks 
+|Name of Input File|Char|260|
+|Name of Report File|Char|260|
+|Name of Chemical|Char|32|
+|Chemical Concentration Units|Char|32|
+|ID String of Each Node|Char|32*Nnodes|
+|ID String of Each Link|Char|32*Nlinks|
+|Index of Head Node of Each Link|Integer|4*Nlinks|
  
 Index of Tail Node of Each Link 
  Integer 
