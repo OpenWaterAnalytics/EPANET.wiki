@@ -8,7 +8,7 @@
 
 |Function|Description|
 |--------|-----------|
-|[ENgetpumptype](https://github.com/OpenWaterAnalytics/EPANET/wiki/ENgetpumptype)||
+|[ENgetpumptype](ENgetpumptype)||
 |[ENgetheadcurve](https://github.com/OpenWaterAnalytics/EPANET/wiki/ENgetheadcurve)||
 |[ENsetcurvevalue](https://github.com/OpenWaterAnalytics/EPANET/wiki/ENsetcurvevalue)||
 |[ENsetcurve](https://github.com/OpenWaterAnalytics/EPANET/wiki/ENsetcurve)||
