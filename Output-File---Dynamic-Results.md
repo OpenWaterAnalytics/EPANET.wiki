@@ -1,4 +1,4 @@
-The Dynamic Results section of the binary Output File contains the following set of data for each reporting period (the reporting time step is written to the Output File's Prolog section and the number of such steps is written to the Epilog section): 
+The Dynamic Results section of the binary [Output File](Output-File) contains the following set of data for each reporting period (the reporting time step is written to the Output File's [Prolog](Prolog) section and the number of such steps is written to the [Epilog](Epilog) section): 
 Item 
  Type 
  Number of Bytes 
