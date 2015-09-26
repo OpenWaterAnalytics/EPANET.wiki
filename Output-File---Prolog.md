@@ -7,22 +7,14 @@ The **Prolog** section of the binary [Output](Output-File) File contains the fol
 |Number of Nodes (Junctions + Reservoirs + Tanks)|Integer|4|
 |Number of Reservoirs & Tanks|Integer|4|
 |Number of Links (Pipes + Pumps + Valves)|Integer|4|
- 
-Number of Pumps 
- Integer 
- 4 
- 
-Number of Valves 
- Integer 
- 4 
- 
-Water Quality Option 
-0 = none 
-1 = chemical 
-2 = age 
-3 = source trace 
- Integer 
- 4 
+|Number of Pumps|Integer|4|
+|Number of Valves|Integer|4|
+|Water Quality Option|Integer|4|
+|&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;0 = none|||
+|&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;1 = chemical|||
+|&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2 = age|||
+|&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;3 = source trace|||
+
  
 Index of Node for Source Tracing 
  Integer 
