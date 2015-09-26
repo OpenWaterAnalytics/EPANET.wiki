@@ -14,69 +14,34 @@ The **Prolog** section of the binary [Output](Output-File) File contains the fol
 |&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;1 = chemical|||
 |&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2 = age|||
 |&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;3 = source trace|||
-
- 
-Index of Node for Source Tracing 
- Integer 
- 4 
- 
-Flow Units Option 
-0 = cubic feet/second 
-1 = gallons/minute 
-2 = million gallons/day 
-3 = Imperial million gallons/day 
-4 = acre-ft/day 
-5 = liters/second 
-6 = liters/minute 
-7 = megaliters/day 
-8 = cubic meters/hour 
-9 = cubic meters/day 
- Integer 
-
- 4 
-
- 
-Pressure Units Option 
-0 = pounds/square inch 
-1 = meters 
-2 = kiloPascals 
- Integer 
- 4 
-
- 
-Time Statistics Flag 
-0 = none (report time series) 
-1 = report time-averaged values 
-2 = report minimum values 
-3 = report maximum values 
-4 = report ranges 
- Integer 
- 4 
-
- 
-Reporting Start Time (seconds) 
- Integer 
- 4 
- 
-Reporting Time Step (seconds) 
- Integer 
- 4 
- 
-Simulation Duration (seconds) 
- Integer 
- 4 
- 
-Problem Title (1st line) 
- Char 
- 80 
- 
-Problem Title (2nd line) 
- Char 
- 80 
- 
-Problem Title (3rd line) 
- Char 
- 80 
+|Index of Node for Source Tracing|Integer|4|
+|Flow Units Option|Integer|4|
+|&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;0 = cubic feet/second|||
+|&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;1 = gallons/minute|||
+|&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2 = million gallons/day|||
+|&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;3 = Imperial million gallons/day|||
+|&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;4 = acre-ft/day|||
+|&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;5 = liters/second|||
+|&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;6 = liters/minute|||
+|&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;7 = megaliters/day|||
+|&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;8 = cubic meters/hour|||
+|&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;9 = cubic meters/day|||
+|Pressure Units Option|Integer|4|
+|&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;0 = pounds/square inch|||
+|&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;1 = meters|||
+|&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2 = kiloPascals|||
+Time Statistics Flag|Integer|4|
+|&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;0 = none (report time series)|||
+|&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;1 = report time-averaged values|||
+|&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2 = report minimum values|||
+|&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;3 = report maximum values|||
+|&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;4 = report ranges|||
+|Reporting Start Time (seconds)|Integer|4|
+|Reporting Time Step (seconds)|Integer|4 |
+|Simulation Duration (seconds)|Integer|4|
+|Problem Title (1st line)|Char|80|
+|Problem Title (2nd line)|Char|80|
+|Problem Title (3rd line)|Char|80|
  
 Name of Input File 
  Char 
