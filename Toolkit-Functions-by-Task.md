@@ -16,7 +16,7 @@
 ||[ENgetlinknodes](ENgetlinknodes)|
 ||[ENgetlinkvalue](ENgetlinkvalue)|
 |||
-|Retrieving information about time patterns|ENgetpatternid|
+|Retrieving information about time patterns|[ENgetpatternid](ENgetpatternid)|
 ||ENgetpatternindex|
 ||ENgetpatternlen|
 ||ENgetpatternvalue|
