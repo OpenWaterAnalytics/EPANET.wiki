@@ -1,4 +1,10 @@
-New functions in 2.1:
+**Enhancement:**
+* 
+
+**Bug fixed:**
+* 
+
+**New functions in 2.1:**
 * [ENgetpumptype](https://github.com/OpenWaterAnalytics/EPANET/wiki/ENgetpumptype)
 * [ENgetheadcurve](https://github.com/OpenWaterAnalytics/EPANET/wiki/ENgetheadcurve)
 * [ENsetcurvevalue](https://github.com/OpenWaterAnalytics/EPANET/wiki/ENsetcurvevalue)
