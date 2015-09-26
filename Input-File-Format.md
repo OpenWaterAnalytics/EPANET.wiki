@@ -4,11 +4,11 @@ The EPANET Toolkit works with an input text file that describes the pipe network
 |:----------------:|:--------------:|:-----------:|:-----------------:|
 |[[TITLE](%5BTITLE%5D)]|[[CURVES](%5BCURVES%5D)]|[[QUALITY](%5BQUALITY%5D)]|[OPTIONS]|
 |[[JUNCTIONS](%5BJUNCTIONS%5D)]|[[PATTERNS](%5BPATTERNS%5D)]|[REACTIONS]|[TIMES]|
-|[[RESERVOIRS](%5BRESERVOIRS%5D)]|[[ENERGY](%5BENERGY%5D)]|[SOURCES]|[REPORT]|
-|[[TANKS](%5BTANKS%5D)]|[STATUS]|[MIXING]|
-|[[PIPES](%5BPIPES%5D)]|[CONTROLS]|
+|[[RESERVOIRS](%5BRESERVOIRS%5D)]|[[ENERGY](%5BENERGY%5D)]|[[SOURCES](%5BSOURCES%5D)]|[REPORT]|
+|[[TANKS](%5BTANKS%5D)]|[[STATUS](%5BSTATUS%5D)]|[[MIXING](%5BMIXING%5D)]|
+|[[PIPES](%5BPIPES%5D)]|[[CONTROLS](%5BCONTROLS%5D)]|
 |[[PUMPS](%5BPIPES%5D)]|[RULES]|
-|[[VALVES](%5BVALVES%5D)]|[DEMANDS]|
+|[[VALVES](%5BVALVES%5D)]|[[DEMANDS](%5BDEMANDS%5D)]|
 |[[EMITTERS](%5BEMITTERS%5D)]|
     
 The order of sections is not important. However, whenever a node or link is referred to in a section it must have already been defined in the [JUNCTIONS], [RESERVOIRS], [TANKS], [PIPES], [PUMPS], or [VALVES] sections. Thus it is recommended that these sections be placed first.
