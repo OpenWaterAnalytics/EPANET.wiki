@@ -1,4 +1,4 @@
-The **Prolog** section of the binary [Output](Output-File) File contains the following data: 
+The **Prolog** section of the binary [Output File](Output-File) contains the following data: 
 
 |Item|Type|# of Bytes|
 |----|----|:----------:|
