@@ -13,11 +13,11 @@ One line for each pump containing:
 **Remarks:** 
 
 1. Keywords consists of:  
-  * **_POWER_** - power for constant energy pump, hp (kw)  
-  * **_HEAD_** - ID of curve that describes head versus flow for the pump  
-  * **_SPEED_** - relative speed setting (normal speed is 1.0, 0 means pump is off)  
-  * **_PATTERN_** - ID of time pattern that describes how speed setting varies with time  
-2. Either **_POWER_** or **_HEAD_** must be supplied for each pump. The other keywords are optional.  
+  * **`POWER`** - power for constant energy pump, hp (kw)  
+  * **`HEAD`** - ID of curve that describes head versus flow for the pump  
+  * **`SPEED`** - relative speed setting (normal speed is 1.0, 0 means pump is off)  
+  * **`PATTERN`** - ID of time pattern that describes how speed setting varies with time  
+2. Either **`POWER`** or **`HEAD`** must be supplied for each pump. The other keywords are optional.  
  
 **Example:** 
 ```
