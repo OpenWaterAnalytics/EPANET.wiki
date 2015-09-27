@@ -21,10 +21,10 @@ Each rule is a series of statements of the form:
   `PRIORITY` _value_    <br>
 
 where: <br>
-_ruleID_ &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; = &nbsp; &nbsp; an ID label assigned to the rule    <br>
-_conditon_n_ &nbsp; = &nbsp; &nbsp; a condition clause    <br>
-_action_n_ &nbsp; &nbsp; &nbsp; = &nbsp; &nbsp; an action clause    <br>
-_priority_ &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;= &nbsp; &nbsp; a priority value (e.g., a number from 1 to 5)   <br> 
+_ruleID_ &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; = &nbsp; an ID label assigned to the rule    <br>
+_conditon_n_ &nbsp; = &nbsp; a condition clause    <br>
+_action_n_ &nbsp; &nbsp; &nbsp; = &nbsp; an action clause    <br>
+_priority_ &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;= &nbsp; a priority value (e.g., a number from 1 to 5)   <br> 
  
 **Remarks:** 
 
