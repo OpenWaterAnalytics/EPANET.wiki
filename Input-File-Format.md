@@ -2,7 +2,7 @@ The EPANET Toolkit works with an input text file that describes the pipe network
 
 |Network Components|System Operation|Water Quality|Options & Reporting|
 |:----------------:|:--------------:|:-----------:|:-----------------:|
-|[[TITLE](%5BTITLE%5D)]|[[CURVES](%5BCURVES%5D)]|[[QUALITY](%5BQUALITY%5D)]|[OPTIONS]|
+|[[TITLE](%5BTITLE%5D)]|[[CURVES](%5BCURVES%5D)]|[[QUALITY](%5BQUALITY%5D)]|[[OPTIONS](%5BOPTIONS%5D)]|
 |[[JUNCTIONS](%5BJUNCTIONS%5D)]|[[PATTERNS](%5BPATTERNS%5D)]|[[REACTIONS](%5BREACTIONS%5D)]|[[TIMES](%5BTIMES%5D)]|
 |[[RESERVOIRS](%5BRESERVOIRS%5D)]|[[ENERGY](%5BENERGY%5D)]|[[SOURCES](%5BSOURCES%5D)]|[REPORT]|
 |[[TANKS](%5BTANKS%5D)]|[[STATUS](%5BSTATUS%5D)]|[[MIXING](%5BMIXING%5D)]|
