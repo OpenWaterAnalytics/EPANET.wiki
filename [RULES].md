@@ -38,7 +38,7 @@ _priority_ &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;= &nbsp; a priority value (e.g., a 
  then this can be expressed using two rules as in  
  &nbsp; &nbsp; &nbsp;  IF A THEN ...  <br>
  &nbsp; &nbsp; &nbsp;  IF B and C THEN ...  <br>
-3. The PRIORITY value is used to determine which rule applies when two or more rules require that conflicting actions be taken on a link. A rule without a priority value always has a lower priority than one with a value. For two rules with the same priority value, the rule that appears first is given the higher priority.  
+3. The `PRIORITY` value is used to determine which rule applies when two or more rules require that conflicting actions be taken on a link. A rule without a priority value always has a lower priority than one with a value. For two rules with the same priority value, the rule that appears first is given the higher priority.  
  
 **Example:** 
 ```
