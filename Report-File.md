@@ -5,4 +5,5 @@ To suppress the writing of all error and warning messages to the Report file eit
 To route a formatted report to a different file than the Report file either include the command FILE _filename_ in the [REPORT] section of the Input file or call the Toolkit function [ENsetreport](ENsetreport)("FILE _filename_"), where _filename_ is the name of the file to use.
 
 **Note:**
+
 When a report file is specified in [ENopen](ENopen) the default is to not report results for any nodes or links (i.e., NODES NONE and LINKS NONE). The only things written to this file are status, warning, and error messages (assuming they were not turn off either in the [REPORT] section of the input file or through the [ENsetreport](ENsetreport) function). Thus by default the file serves only as a message logger. If requested that results be reported on for either all nodes (or links) or for specific ones, then the results will be written to this file unless a secondary report file is specified, either in the [REPORT] section or through [ENsetreport](ENsetreport). This secondary report file is for results only, not for status, warning and error messages.
