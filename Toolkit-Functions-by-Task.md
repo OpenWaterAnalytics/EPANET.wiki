@@ -17,13 +17,13 @@
 ||[ENgetlinkvalue](ENgetlinkvalue)|
 |||
 |Retrieving information about time patterns|[ENgetpatternid](ENgetpatternid)|
-||ENgetpatternindex|
-||ENgetpatternlen|
-||ENgetpatternvalue|
+||[ENgetpatternindex](ENgetpatternindex)|
+||[ENgetpatternlen](ENgetpatternlen)|
+||[ENgetpatternvalue](ENgetpatternvalue)|
 |||
-|Retrieving other network information|ENgetcontrol|
-||ENgetqualtype|
-||ENgetoption|
+|Retrieving other network information|[ENgetcontrol](ENgetcontrol)|
+||[ENgetqualtype](ENgetqualtype)|
+||[ENgetoption](ENgetoption)|
 |||
 |Setting new values for network parameters|ENsetcontrol|
 ||ENsetnodevalue|
