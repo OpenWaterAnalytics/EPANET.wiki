@@ -1,6 +1,8 @@
 **Declaration:** 
 
-`int ENopen( char* f1, char* f2, char* f3)`
+``` C
+int ENopen( char* f1, char* f2, char* f3)
+```
  
 **Description:**  Opens the Toolkit to analyze a particular distribution system.  
 
@@ -11,7 +13,7 @@
  
 **Returns:** Returns an [error code](https://github.com/OpenWaterAnalytics/EPANET/wiki/Error-Codes)
  
-**Notes:** 
+**Notes:**
 If there is no need to save EPANET's binary Output file then _f3_ can be an empty string ("").
 
 ENopen must be called before any of the other toolkit functions (except [ENepanet](ENepanet)) are used.  
