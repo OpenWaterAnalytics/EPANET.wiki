@@ -1,7 +1,7 @@
-**Enhancement:**
+**Enhancements:**
 * 
 
-**Bug fixed:**
+**Bugs fixed:**
 * 
 
 **New functions in 2.1:**
