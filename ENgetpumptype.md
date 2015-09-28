@@ -1,8 +1,10 @@
-**ENgetpumptype**
+**Declaration:**
 
 `int ENgetpumptype(int index, int *type)`
 
-**Description**: retrieves the type of a pump for specific link index.
+**Description**:
+
+Retrieves the type of a pump for specific link index.
 
 **Arguments:**
 * _index_: index of pump in list of links
