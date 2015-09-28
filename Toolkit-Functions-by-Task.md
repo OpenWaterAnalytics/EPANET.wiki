@@ -25,27 +25,27 @@
 ||[ENgetqualtype](ENgetqualtype)|
 ||[ENgetoption](ENgetoption)|
 |||
-|Setting new values for network parameters|ENsetcontrol|
-||ENsetnodevalue|
-||ENsetlinkvalue|
-||ENaddpattern|
-||ENsetpattern|
-||ENsetpatternvalue|
-||ENsetqualtype|
-||ENsettimeparam|
-||ENsetoption|
+|Setting new values for network parameters|[ENsetcontrol](ENsetcontrol)|
+||[ENsetnodevalue](ENsetnodevalue)|
+||[ENsetlinkvalue](ENsetlinkvalue)|
+||[ENaddpattern](ENaddpattern)|
+||[ENsetpattern](ENsetpattern)|
+||[ENsetpatternvalue](ENsetpatternvalue)|
+||[ENsetqualtype](ENsetqualtype)|
+||[ENsettimeparam](ENsettimeparam)|
+||[ENsetoption](ENsetoption)|
 |||
-|Saving and using hydraulic analysis results files|ENsavehydfile|
-||ENusehydfile|
+|Saving and using hydraulic analysis results files|[ENsavehydfile](ENsavehydfile)|
+||[ENusehydfile](ENusehydfile)|
 |||
-|Running a hydraulic analysis|ENsolveH|
-||ENopenH|
-||ENinitH|
-||ENrunH|
-||ENnextH|
-||ENcloseH|
+|Running a hydraulic analysis|[ENsolveH](ENsolveH)|
+||[ENopenH](ENopenH)|
+||[ENinitH](ENinitH)|
+||[ENrunH](ENrunH)|
+||[ENnextH](ENnextH)|
+||[ENcloseH](ENcloseH)|
 |||
-|Running a water quality analysis|ENsolveQ|
+|Running a water quality analysis|[ENsolveQ](ENsolveQ)|
 ||ENopenQ|
 ||ENinitQ|
 ||ENrunQ|
