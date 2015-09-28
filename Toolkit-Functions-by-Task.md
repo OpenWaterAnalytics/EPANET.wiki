@@ -15,6 +15,7 @@
 ||[ENgetlinktype](ENgetlinktype)|
 ||[ENgetlinknodes](ENgetlinknodes)|
 ||[ENgetlinkvalue](ENgetlinkvalue)|
+||[ENgetpumptype](ENgetpumptype)|
 |||
 |Retrieving information about time patterns|[ENgetpatternid](ENgetpatternid)|
 ||[ENgetpatternindex](ENgetpatternindex)|
@@ -24,6 +25,14 @@
 |Retrieving other network information|[ENgetcontrol](ENgetcontrol)|
 ||[ENgetqualtype](ENgetqualtype)|
 ||[ENgetoption](ENgetoption)|
+||[ENgetheadcurve](ENgetheadcurve)|
+||[ENgetcurvevalue](ENgetcurvevalue)|
+||[ENgetcurve](ENgetcurve)|
+||[ENgetcurvelen](ENgetcurvelen)|
+||[ENgetcurveid](ENgetcurveid)|
+||[ENgetcurveindex](ENgetcurveindex)|
+||[ENgetcoord](ENgetcoord)|
+||[ENgetstatistic](ENgetstatistic)|
 |||
 |Setting new values for network parameters|[ENsetcontrol](ENsetcontrol)|
 ||[ENsetnodevalue](ENsetnodevalue)|
@@ -34,6 +43,10 @@
 ||[ENsetqualtype](ENsetqualtype)|
 ||[ENsettimeparam](ENsettimeparam)|
 ||[ENsetoption](ENsetoption)|
+||[ENsetcurvevalue](ENsetcurvevalue)|
+||[ENsetcurve](ENsetcurve)|
+||[ENaddcurve](ENaddcurve)|
+||[ENsetcoord](ENsetcoord)|
 |||
 |Saving and using hydraulic analysis results files|[ENsavehydfile](ENsavehydfile)|
 ||[ENusehydfile](ENusehydfile)|
