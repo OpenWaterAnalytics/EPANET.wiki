@@ -1,6 +1,8 @@
 **Declaration:**
 
-`int ENclose(void)`
+``` C
+int ENclose(void)
+```
 
 **Description**: Closes down the Toolkit system (including all files being processed).
 
