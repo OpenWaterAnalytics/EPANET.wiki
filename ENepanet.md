@@ -4,9 +4,7 @@
 int ENepanet( char* f1, char* f2, char* f3, void (*) (vfunc) )
 ```
 
-**Description:**
-
-Runs a complete EPANET simulation.  
+**Description:** runs a complete EPANET simulation.  
 
 **Arguments:**
   
@@ -15,13 +13,9 @@ Runs a complete EPANET simulation.
 * _f3_: name of an optional binary output file 
 * _vfunc_: pointer to a user-supplied function which accepts a character string as its argument. 
   
-**Returns:**
+**Returns:** returns an [error code](Error-Codes).
 
-Returns an [error code](Error-Codes).
-
-**Notes:**
-
-`ENepanet` is a stand-alone function and does not interact with any of the other functions in the toolkit.  
+**Notes:** `ENepanet` is a stand-alone function and does not interact with any of the other functions in the toolkit.  
   
 If there is no need to save EPANET's binary output file then _f3_ can be an empty string ("").  
  
