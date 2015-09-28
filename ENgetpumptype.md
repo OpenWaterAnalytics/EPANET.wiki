@@ -1,6 +1,8 @@
 **Declaration:**
 
-`int ENgetpumptype(int index, int *type)`
+``` C
+int ENgetpumptype(int index, int *type)
+```
 
 **Description**:
 
