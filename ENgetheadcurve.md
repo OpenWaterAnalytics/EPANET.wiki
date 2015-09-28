@@ -1,6 +1,8 @@
 **ENgetheadcurve**
 
-`int ENgetheadcurve(int index, char *id)`
+``` C
+int ENgetheadcurve(int index, char *id)
+```
 
 **Description**: retrieves ID of a head curve for specific link index
 
