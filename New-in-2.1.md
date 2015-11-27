@@ -9,7 +9,7 @@
 |Function|Description|
 |--------|-----------|
 |[ENgetpumptype](ENgetpumptype)|Retrieves the type of a pump for specific link index|
-|[ENgetheadcurveindex](ENgetheadcurve)|Retrieves index of a head curve for specific link index|
+|[ENgetheadcurveindex](ENgetheadcurveindex)|Retrieves index of a head curve for specific link index|
 |[ENsetcurvevalue](ENsetcurvevalue)|Sets x,y point for a specific point and curve|
 |[ENsetcurve](ENsetcurve)|Sets x,y values for a specific curve|
 |[ENaddcurve](ENaddcurve)|Adds a new curve appended to the end of the existing curves|
