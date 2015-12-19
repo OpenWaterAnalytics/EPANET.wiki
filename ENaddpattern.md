@@ -17,8 +17,6 @@ The ID label should contain no more than 31 characters.
 The new pattern will contain a single time period whose multiplier factor is 1.  
 
 Use the [ENsetpattern](ENsetpattern) function to populate the pattern with a specific set of multipliers after first retrieving its index with the [ENgetpatternindex](ENgetpatternindex) function.  
-  
-**See Also:** [ENsetpattern](ENsetpattern)
 
 **Example:** 
 ``` C
@@ -28,3 +26,5 @@ Use the [ENsetpattern](ENsetpattern) function to populate the pattern with a spe
  ENaddpattern(patId);  
  ENgetpatternindex(patId, patIndex);  
  ENsetpattern(patIndex, patFactors, 6);   
+```
+**See Also:** [ENsetpattern](ENsetpattern)
