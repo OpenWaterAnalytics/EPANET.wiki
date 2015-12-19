@@ -9,7 +9,7 @@ int ENaddpattern( char* id )
 **Arguments:**
  * _id:_ ID label of pattern 
  
-**Returns:** Returns an [error code](https://github.com/OpenWaterAnalytics/EPANET/wiki/Error-Codes)
+**Returns:** Returns an [error code](https://github.com/OpenWaterAnalytics/EPANET/wiki/Error-Codes).
  
 **Notes:**
 The ID label should contain no more than 31 characters.  
