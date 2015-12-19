@@ -10,7 +10,7 @@ int ENgetqualtype( int* qualcode, int* tracenode )
  * _qualcode:_ &nbsp;&nbsp;&nbsp;water quality analysis code (see below) 
  * _tracenode:_ &nbsp;&nbsp;index of node traced in a source tracing analysis 
 
-**Returns:** Returns an [error code](https://github.com/OpenWaterAnalytics/EPANET/wiki/Error-Codes)
+**Returns:** Returns an [error code](https://github.com/OpenWaterAnalytics/EPANET/wiki/Error-Codes).
  
 **Notes:** Water quality analysis codes are as follows:  
 
