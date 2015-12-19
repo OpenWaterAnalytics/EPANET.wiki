@@ -10,7 +10,7 @@ int ENgetlinkid( int index, char* id )
  * _index:_ &nbsp;link index 
  * _id:_ &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;ID label of link 
  
-**Returns:** Returns an [error code](https://github.com/OpenWaterAnalytics/EPANET/wiki/Error-Codes)
+**Returns:** Returns an [error code](https://github.com/OpenWaterAnalytics/EPANET/wiki/Error-Codes).
  
 **Notes:** The ID label string should be sized to hold at least 32 characters.  
 
