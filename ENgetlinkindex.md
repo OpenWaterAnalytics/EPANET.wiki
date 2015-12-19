@@ -10,7 +10,7 @@ int ENgetlinkindex( char* id, int* index )
  * _id:_ &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;link ID label 
  * _index:_ &nbsp;link index 
 
-**Returns:** Returns an [error code](https://github.com/OpenWaterAnalytics/EPANET/wiki/Error-Codes)
+**Returns:** Returns an [error code](https://github.com/OpenWaterAnalytics/EPANET/wiki/Error-Codes).
  
 **Notes:** Link indexes are consecutive integers starting from 1.  
   
