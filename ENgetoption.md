@@ -10,7 +10,7 @@ int ENgetoption( int optioncode, float* value )
  * _optioncode:_ &nbsp;an option code (see below) 
  * _value:_ &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;an option value 
  
-**Returns:** Returns an [error code](https://github.com/OpenWaterAnalytics/EPANET/wiki/Error-Codes)
+**Returns:** Returns an [error code](https://github.com/OpenWaterAnalytics/EPANET/wiki/Error-Codes).
  
 **Notes:** Option codes consist of the following constants:  
 
