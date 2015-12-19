@@ -11,7 +11,7 @@ int ENopen( char* f1, char* f2, char* f3)
  * _f2:_ name of an output Report file 
  * _f3:_ name of an optional binary Output file 
  
-**Returns:** Returns an [error code](https://github.com/OpenWaterAnalytics/EPANET/wiki/Error-Codes)
+**Returns:** Returns an [error code](https://github.com/OpenWaterAnalytics/EPANET/wiki/Error-Codes).
  
 **Notes:**
 If there is no need to save EPANET's binary Output file then _f3_ can be an empty string ("").
