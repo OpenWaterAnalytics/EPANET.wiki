@@ -18,7 +18,7 @@
  * _level:_ &nbsp;&nbsp;&nbsp;&nbsp;value of controlling water level or pressure for level controls or of time of control action (in seconds) for time-based controls 
 
 
-**Returns:** Returns an [error code](https://github.com/OpenWaterAnalytics/EPANET/wiki/Error-Codes)
+**Returns:** Returns an [error code](https://github.com/OpenWaterAnalytics/EPANET/wiki/Error-Codes).
  
 **Notes:**
 Controls are indexed starting from 1 in the order in which they were entered into the [CONTROLS] section of the EPANET input file.  
