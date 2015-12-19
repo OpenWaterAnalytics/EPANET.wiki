@@ -10,7 +10,7 @@ int ENgetnodetype( int index, int* typecode )
  * _index:_ &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;node index 
  * _typecode:_ &nbsp;&nbsp;node-type code (see below) 
 
-**Returns:** Returns an [error code](https://github.com/OpenWaterAnalytics/EPANET/wiki/Error-Codes)
+**Returns:** Returns an [error code](https://github.com/OpenWaterAnalytics/EPANET/wiki/Error-Codes).
  
 **Notes:** Node indexes are consecutive integers starting from 1.  
 
