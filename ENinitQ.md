@@ -12,12 +12,12 @@ int ENinitQ( int saveflag )
 
 **Returns:** returns an [error code](Error-Codes).
 
-**Notes:** Call ENinitQ prior to running a water quality analysis using [ENrunQ](ENrunQ) in conjunction with either [ENnextQ](ENnextQ) or [ENstepQ](ENstepQ). 
+**Notes:** Call ENinitQ prior to running a water quality analysis using <u>[ENrunQ](ENrunQ)</u> in conjunction with either <u>[ENnextQ](ENnextQ)</u> or <u>[ENstepQ](ENstepQ)</u>. 
 
-[ENopenQ](ENopenQ) must have been called prior to calling ENinitQ.  
+<u>[ENopenQ](ENopenQ)</u> must have been called prior to calling ENinitQ.  
 
-Do not call ENinitQ if a complete water quality analysis is being made with a call to [ENsolveQ](ENsolveQ).  
+Do not call ENinitQ if a complete water quality analysis is being made with a call to <u>[ENsolveQ](ENsolveQ)</u>.  
 
-Set _saveflag_ to 1 if you intend to use [ENreport](ENreport) to generate a report or wish to save computed results to the binary output file.  
+Set _saveflag_ to 1 if you intend to use <u>[ENreport](ENreport)</u> to generate a report or wish to save computed results to the binary output file.  
  
 **See Also:** [ENopenQ](ENopenQ), [ENrunQ](ENrunQ), [ENnextQ](ENnextQ), [ENstepQ](ENstepQ), [ENcloseQ](ENcloseQ)
