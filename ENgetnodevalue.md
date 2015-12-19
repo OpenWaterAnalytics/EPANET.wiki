@@ -11,7 +11,7 @@ int ENgetnodevalue( int index, int paramcode, float* value )
  * _paramcode:_ &nbsp;&nbsp; parameter code (see below) 
  * _value:_  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;parameter value 
 
-**Returns:** Returns an [error code](https://github.com/OpenWaterAnalytics/EPANET/wiki/Error-Codes)
+**Returns:** Returns an [error code](https://github.com/OpenWaterAnalytics/EPANET/wiki/Error-Codes).
  
 **Notes:** Node indexes are consecutive integers starting from 1.  
 
