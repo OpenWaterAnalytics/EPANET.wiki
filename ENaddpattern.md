@@ -21,7 +21,7 @@ Use the [ENsetpattern](ENsetpattern) function to populate the pattern with a spe
 **See Also:** [ENsetpattern](ENsetpattern)
 
 **Example:** 
-```
+``` C
  char  patId[] = "NewPattern";  
  float patFactors[] = {0.8, 1.1, 1.4, 1.1, 0.8, 0.7};  
  int   patIndex;  
