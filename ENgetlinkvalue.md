@@ -41,8 +41,4 @@ Flow rate is positive if the direction of flow is from the designated start node
 
 Values are returned in units which depend on the units used for flow rate in the EPANET input file (see [Units of Measurement](Units of Measurement)).  
  
-  
- 
-
-
 **See Also:** [ENgetlinkindex](ENgetlinkindex)  
