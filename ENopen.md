@@ -7,9 +7,9 @@ int ENopen( char* f1, char* f2, char* f3)
 **Description:**  Opens the Toolkit to analyze a particular distribution system.  
 
 **Arguments:**
- * _f1:_ name of an EPANET Input file 
- * _f2:_ name of an output Report file 
- * _f3:_ name of an optional binary Output file 
+ * _f1:_ name of an EPANET <u>[Input file](Input file)</u>
+ * _f2:_ name of an output <u>[Report file](Report file)</u>
+ * _f3:_ name of an optional binary <u>[Output file](Output file)</u>
  
 **Returns:** Returns an [error code](https://github.com/OpenWaterAnalytics/EPANET/wiki/Error-Codes).
  
