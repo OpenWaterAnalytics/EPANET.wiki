@@ -9,7 +9,7 @@ int ENgetflowunits( int* unitscode )
 **Arguments:**
  * _unitscode:_ &nbsp;value of a flow units code number (see below). 
 
-**Returns:** Returns an [error code](https://github.com/OpenWaterAnalytics/EPANET/wiki/Error-Codes)
+**Returns:** Returns an [error code](https://github.com/OpenWaterAnalytics/EPANET/wiki/Error-Codes).
  
 **Notes:** Flow units codes are as follows:  
 
