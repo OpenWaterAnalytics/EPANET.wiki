@@ -10,7 +10,7 @@ int ENgetcount( int countcode, int *count )
  * _countcode:_ &nbsp;component code (see below) 
  * _count:_ &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;number of _countcode_ components in the network 
 
-**Returns:** Returns an [error code](https://github.com/OpenWaterAnalytics/EPANET/wiki/Error-Codes)
+**Returns:** Returns an [error code](https://github.com/OpenWaterAnalytics/EPANET/wiki/Error-Codes).
  
 **Notes:** Component codes consist of the following:  
 
