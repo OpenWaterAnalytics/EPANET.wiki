@@ -10,7 +10,7 @@ int ENgetpatternlen( int index, int* len )
  * _index:_ &nbsp;pattern index 
  * _len:_ &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;number of time periods in the pattern 
 
-**Returns:** Returns an [error code](https://github.com/OpenWaterAnalytics/EPANET/wiki/Error-Codes)
+**Returns:** Returns an [error code](https://github.com/OpenWaterAnalytics/EPANET/wiki/Error-Codes).
  
 **Notes:** Pattern indexes are consecutive integers starting from 1.  
   
