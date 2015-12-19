@@ -11,7 +11,7 @@ int ENgetlinknodes( int index, int* fromnode, int* tonode )
  * _fromnode:_ &nbsp; index of node at start of link 
  * _tonode:_ &nbsp;&nbsp;&nbsp;&nbsp;&nbsp; index of node at end of link 
 
-**Returns:** Returns an [error code](https://github.com/OpenWaterAnalytics/EPANET/wiki/Error-Codes)
+**Returns:** Returns an [error code](https://github.com/OpenWaterAnalytics/EPANET/wiki/Error-Codes).
  
 **Notes:** Node and link indexes are consecutive integers starting from 1.  
  
