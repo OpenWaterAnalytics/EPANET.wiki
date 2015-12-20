@@ -24,7 +24,7 @@ int ENsettimeparam( int paramcode, long timevalue )
 | EN_REPORTSTEP | 5 | Reporting time step |
 | EN_REPORTSTART | 6 | Report starting time |
 | EN_RULESTEP | 7 | Time step for evaluating rule-based controls |
-| EN_STATISTIC | 8 | Type of time series post-processing used: 
+| EN_STATISTIC | 8 | Type of time series post-processing to use 
 | |      |  |      
 
 The codes for EN_STATISTIC are:  
