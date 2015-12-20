@@ -21,7 +21,7 @@
 **Returns:** Returns an [error code](https://github.com/OpenWaterAnalytics/EPANET/wiki/Error-Codes).
  
 **Notes:**
-Controls are indexed starting from 1 in the order in which they were entered into the [[CONTROLS](%5BCONTROLS%5D)] section of the EPANET input file.  
+Controls are indexed starting from 1 in the order in which they were entered into the [[CONTROLS](%5BCONTROLS%5D)] section of the EPANET [input file](input file).  
  
  Control type codes consist of the following:  
 
