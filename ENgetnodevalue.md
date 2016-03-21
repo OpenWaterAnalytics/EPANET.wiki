@@ -49,6 +49,8 @@ The following parameter codes apply only to storage tank nodes:
 | EN_MAXLEVEL | 21 | Maximum water level |
 | EN_MIXFRACTION | 22 | Fraction of total volume occupied by the inlet/outlet zone in a 2-compartment tank |
 | EN_TANK_KBULK | 23 | Bulk reaction rate coefficient |
+| EN_TANKVOLUME | 24 | Tank volume (dev-2.1)|
+| EN_MAXVOLUME | 25 | Maximum water volume (dev-2.1)|
 | |      |  | 
 
 Parameters 9 - 13 (EN_DEMAND through EN_SOURCEMASS) are computed values. The others are input design parameters.  
