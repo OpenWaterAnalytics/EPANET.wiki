@@ -37,7 +37,7 @@ Link parameter codes consist of the following constants:
 | EN_LINKPATTERN | 15 |  |
 | |      |  |      
  
-Parameters 8 - 13 (EN_FLOW through EN_ENERGY) are computed values. The others are design parameters.  
+Parameters 8 - 14 (EN_FLOW through EN_LINKQUAL) are computed values. The others are design parameters.  
 
 Flow rate is positive if the direction of flow is from the designated start node of the link to its designated end node, and negative otherwise.  
 
