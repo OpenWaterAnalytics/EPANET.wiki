@@ -33,6 +33,8 @@ Link parameter codes consist of the following constants:
 | EN_STATUS | 11 | Actual link status (0 = closed, 1 = open) |
 | EN_SETTING | 12 | Roughness for pipes, actual speed for pumps, actual setting for valves |
 | EN_ENERGY | 13 | Energy expended in kwatts |
+| EN_LINKQUAL | 14 |  |
+| EN_LINKPATTERN | 15 |  |
 | |      |  |      
  
 Parameters 8 - 13 (EN_FLOW through EN_ENERGY) are computed values. The others are design parameters.  
