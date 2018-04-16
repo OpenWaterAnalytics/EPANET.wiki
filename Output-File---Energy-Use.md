@@ -1,6 +1,6 @@
 The Energy Use section of the [Output File](Output-File) contains the following data: 
 
-|Item (Repeated for Each Pump)|Type|# Bytes|
+|Item (First Seven Repeated for Each Pump)|Type|# Bytes|
 |-----------------------------|----|:-----:|
 |Pump Index in list of links|Integer|4|
 |Pump Utilization (%)|Float|4|
