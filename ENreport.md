@@ -4,7 +4,7 @@
 int ENreport( void ) 
 ```
  
-**Description:** Writes a formatted text report on simulation results to the [Report file](Report file).  
+**Description:** Writes a formatted text report on simulation results to the [Report file](https://github.com/OpenWaterAnalytics/EPANET/wiki/Report-File).  
  
 **Returns:** Returns an [error code](https://github.com/OpenWaterAnalytics/EPANET/wiki/Error-Codes).
  
