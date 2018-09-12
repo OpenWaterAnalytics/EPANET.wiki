@@ -44,7 +44,7 @@ Link variables include:
 * Flow
 * Velocity
 * Headloss
-* Position (same as status – open, active, closed)
+* State (same as status – open, active, closed)
 * Setting (Roughness for pipes, speed for pumps, pressure/flow setting for valves)
 * Reaction (reaction rate)
 * F-Factor (friction factor).
