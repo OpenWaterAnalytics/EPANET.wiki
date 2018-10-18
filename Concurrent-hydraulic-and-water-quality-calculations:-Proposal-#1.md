@@ -1,4 +1,4 @@
-# Concurrent Hydraulics and Water Quality Calculations
+## Abstract 
 
 This goal of this task is to use a producer-consumer multi-threading model to execute hydraulic and water quality calculations concurrently. Historically, EPANET was designed to run sequentially in a single thread calculating hydraulics a priori and caching the results in a binary hydraulics file and then reading from the file as water quality is calculated. Recently, a new feature was added that sequentially interleaves the hydraulic and water quality calculations as it steps through time, eliminating the need to cache hydraulic results. The task described here envisions a similar scheme with the major exception being that hydraulics and water quality would be calculated using two separate threads running concurrently. Such a multi-threading approach can produce the same results while reducing the total wall time associated of the simulation compared to caching results or running sequentially. While advantageous, this approach is somewhat more complicated. Hopefully, this document will make the requirements clear. 
 
