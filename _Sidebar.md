@@ -1,4 +1,4 @@
-*[Project Proposals](https://github.com/OpenWaterAnalytics/EPANET/wiki/Project-Proposals)*
+**[Project Proposals](https://github.com/OpenWaterAnalytics/EPANET/wiki/Project-Proposals)**
 
 **[Home](https://github.com/OpenWaterAnalytics/EPANET/wiki)**
 
