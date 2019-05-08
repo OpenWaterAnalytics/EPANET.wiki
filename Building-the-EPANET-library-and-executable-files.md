@@ -1,1 +1,1 @@
-# Building the EPANET library and executable files
+The most straightforward way to build the EPANET files is by using `CMAKE` ([https://cmake.org/](https://cmake.org/)). The project's `CMAKE` file (`CMakeLists.txt`) is located on the root directory.
