@@ -6,7 +6,7 @@ The OWA-EPANET Toolkit is an open-source version of the original EPANET Toolkit 
 - allowing multiple projects to be analyzed in parallel in a thread-safe manner
 - adding the ability to use pressure dependent demands in hydraulic analyses
 - producing more robust results with regard to hydraulic convergence, low/zero flow conditions, and water quality mass balance
-- achieving faster run times for hydraulic analyses.
+- achieving faster run times for single period hydraulic analyses.
 
 Before using the OWA-EPANET Toolkit one should be familiar with the way that EPANET represents a pipe network, the design and operating information it requires, and the steps it uses to simulate a network's behavior. More informaton on these topics is available from the [EPANET 2 Users Manual](https://nepis.epa.gov/Adobe/PDF/P1007WWU.pdf). The description of an [EPANET input file](https://github.com/OpenWaterAnalytics/EPANET/wiki/Input-File-Format) identifies all of a network's objects and their properties to which the toolkit provides access. Full documentation for the OWA-EPANET toolkit can be found by clicking the **API Documentation** tab below.
 
