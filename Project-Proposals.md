@@ -1,2 +1,0 @@
-## Links to Project Proposals
-[Proposal #1: Concurrent hydraulics and water quality calculations](https://github.com/OpenWaterAnalytics/EPANET/wiki/Concurrent-hydraulic-and-water-quality-calculations:-Proposal-%231)
