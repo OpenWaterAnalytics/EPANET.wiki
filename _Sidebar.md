@@ -1,6 +1,6 @@
 **[Home](https://github.com/OpenWaterAnalytics/EPANET/wiki)**
 
-[Building EPANET](https://github.com/OpenWaterAnalytics/EPANET/wiki/How-to-Build-EPANET)
+[Building EPANET](https://github.com/OpenWaterAnalytics/EPANET/wiki/How-to-Build-OWA-EPANET)
 
 [Using EPANET](https://github.com/OpenWaterAnalytics/EPANET/wiki/How-to-Use-the-EPANET-Toolkit)
 
